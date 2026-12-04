@@ -715,11 +715,12 @@ const RESTAURANT_LIST_SARASOTA = "https://drive.google.com/file/d/16duDOCQhUKjzX
 const RESTAURANT_LIST_TAMPA = "https://drive.google.com/file/d/1T6rVMlP1MqaRshYkE9Dl5e7Q_njTM57A/view?usp=sharing";
 const RESTAURANT_LIST_ORLANDO = "https://drive.google.com/file/d/1zCNFqOIM1xmzI3f5c_3aRcjgsg9Cxywt/view?usp=sharing";
 const RESTAURANT_LIST_FORT_LAUDERDALE = "https://drive.google.com/file/d/1bY8pEwUCLddKcq2mpAtwYNFbea2J4mWJ/view?usp=sharing";
-// Updated 2026-10-31, superseding the 2026-10-26 link (Christopher: "Please
-// update the Fort Myers and Tampa restaurant kit links"). Fort Myers / Cape
+// Updated 2026-12-04 ("Fort Myers Updated 12.3.26.pdf", Christopher: "switch
+// out the fort myers venue kit on the private event templates"), superseding
+// the 2026-10-31 link, which itself superseded 2026-10-26. Fort Myers / Cape
 // Coral only - the Naples side of this slug uses
 // RESTAURANT_LIST_NAPLES_MIAMI and is untouched.
-const RESTAURANT_LIST_FORT_MYERS = "https://drive.google.com/file/d/1FzlLhp188Zgv6r9tX9jlJ37gVyZb_6IK/view?usp=sharing";
+const RESTAURANT_LIST_FORT_MYERS = "https://drive.google.com/file/d/1RnzxlKSvpWMkYREan2pS3J3IO3dxV8gj/view?usp=sharing";
 const RESTAURANT_LIST_GRAND_RAPIDS = "https://drive.google.com/file/d/1_tpH4iq8jeYF07RXhH-FjC7BhPl5SOtZ/view?usp=sharing";
 const RESTAURANT_LIST_NAPLES_MIAMI = "https://drive.google.com/file/d/1o84eo8n8kaQHyf2yzH7Zkec3cSrwf3jp/view?usp=sharing";
 const CADILLAC_VENUE_LIST = "https://docs.google.com/document/d/1wsJfW_gH5Vz2CF7XDC4Y70wQh8MRAayLh5xcIcT_NHY/edit?usp=sharing";
