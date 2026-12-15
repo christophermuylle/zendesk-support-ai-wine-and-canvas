@@ -54,6 +54,7 @@ const CORPORATE_KEYWORDS = [
   "staff",
   "office",
   "employees",
+  "company",
   "team building",
   // Added 2026-11-25. keywordMatches is a literal whole-token match, so
   // "team building" with a space does not cover the closed-up or hyphenated
@@ -76,10 +77,21 @@ const CORPORATE_KEYWORDS = [
   "team-building",
   "team event",
   "team bonding",
-  "company event",
+  "coworkers",
+  "co-workers",
+  "work event",
+  "work party",
   "corporate",
   "employee",
   "coworker",
+  // "company" (bare word) added 2026-12-15, same change on both brands -
+  // Christopher, on WC #31241 ("Company Holiday Party" quoted at the
+  // standard rate instead of corporate): "Keywords should be the same for
+  // both brands. Company holiday party is definitely corporate." Painting
+  // and Vino already had bare "company" since 2026-09-22; Wine and Canvas
+  // only had the narrower phrase "company event", which "Company Holiday
+  // Party" doesn't contain. Folding "company event" into bare "company"
+  // (strictly broader, so nothing is lost) rather than keeping both.
 ];
 
 // Christopher approved this starting set ("Yes, cast the similar wide net
@@ -185,6 +197,8 @@ const KIDS_KEYWORDS = [
   "sons birthday",
   "daughter's birthday",
   "daughters birthday",
+  "my son",
+  "my daughter",
   "children",
   "sweet 16",
   "sweet sixteen",
@@ -250,6 +264,7 @@ export function mentionsGiftDonation(ctx: TicketContext): boolean {
 // genuinely "standard" rather than merely unclassified. Added 2026-09-25
 // so the classifier can tell those two apart; see the null return below.
 const STANDARD_KEYWORDS = [
+  "association", // parity with Painting and Vino, 2026-12-15
   "hoa",
   "homeowners association",
   "homeowner's association",

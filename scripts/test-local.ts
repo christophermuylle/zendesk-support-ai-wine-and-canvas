@@ -1581,6 +1581,7 @@ async function main() {
       ["Additional Info: to support our cause", "fundraiser"],
       ["Additional Info: an employee appreciation night", "corporate"],
       ["Additional Info: a launch party at my office", "corporate"],
+      ["Company Holiday Party", "corporate"], // #31241 - bare "company" was missing from this brand's CORPORATE_KEYWORDS
       ["Additional Info: one of our celebrations", "standard"],
       ["Additional Info: a few families getting together", "standard"],
       ["Additional Info: an event for every resident", "standard"],
